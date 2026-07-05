@@ -1,0 +1,20 @@
+local pet = workspace:WaitForChild("Pet") -- Pet modelinin adını yaz
+
+local head = pet:FindFirstChild("Head") or pet.PrimaryPart
+
+local billboard = Instance.new("BillboardGui")
+billboard.Name = "OneOfOne"
+billboard.Adornee = head
+billboard.Size = UDim2.new(0, 200, 0, 50)
+billboard.StudsOffset = Vector3.new(0, 3, 0)
+billboard.AlwaysOnTop = true
+billboard.Parent = head
+
+local text = Instance.new("TextLabel")
+text.Size = UDim2.new(1, 0, 1, 0)
+text.BackgroundTransparency = 1
+text.Text = "1 of 1"
+text.TextScaled = true
+text.TextColor3 = Color3.fromRGB(255, 215, 0)
+text.Font = Enum.Font.GothamBold
+text.Parent = billboard
